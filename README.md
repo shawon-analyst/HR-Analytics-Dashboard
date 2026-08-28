@@ -1,8 +1,10 @@
-# 📊 HR Analytics Dashboard 
+# 📊 HR Analytics Dashboard | Employee Attrition Insights
 
 An interactive **Power BI dashboard** that analyzes employee attrition patterns across an organization — built on the classic **IBM HR Analytics Employee Attrition dataset**. The report combines a clean dark/light themed UI with dynamic slicers, letting HR stakeholders drill into attrition by department, gender, age group, education field, and job role in real time.
 
-![Dashboard Overview](assets/dashboard-overview-dark.png)
+🔗 **[View Live Interactive Dashboard](https://app.powerbi.com/view?r=eyJrIjoiNzRmMDdmMjktMjJhNS00ZGFhLWE5OTgtZGI5ZTA3MDRhMDc5IiwidCI6IjNjZDA3OTg4LTUyNjMtNDA2NC1hZDU1LWU5NTZhYjNkZDExNyIsImMiOjEwfQ%3D%3D)**
+
+![Dashboard Overview](Dashboard_Img/Dark_version.png)
 
 ---
 
@@ -35,9 +37,7 @@ Employee attrition is one of the most expensive and hardest-to-diagnose problems
 - **Job Satisfaction by Role** — 100%-stacked bar chart showing the distribution of satisfaction ratings (1–4) across ten job roles.
 - **Fully cross-filtered** — every slicer (department, gender) instantly updates all six visuals and all KPI cards, demonstrating a properly connected data model rather than isolated charts.
 
-![Department & Gender Filtering](assets/dashboard-department-filter.png)
-
-![Light Theme with Cross-Filtering](assets/dashboard-light-filtered.png)
+![Light Theme with Cross-Filtering](Dashboard_Img/Light_version.png)
 
 ---
 
@@ -76,8 +76,12 @@ The report is built on a **star schema** for clean, fast cross-filtering:
 
 ## 🚀 How to Use
 
+**Option 1 — View online (no installation needed)**
+Open the [live interactive dashboard](https://app.powerbi.com/view?r=eyJrIjoiNzRmMDdmMjktMjJhNS00ZGFhLWE5OTgtZGI5ZTA3MDRhMDc5IiwidCI6IjNjZDA3OTg4LTUyNjMtNDA2NC1hZDU1LWU5NTZhYjNkZDExNyIsImMiOjEwfQ%3D%3D) directly in your browser and interact with all slicers and visuals.
+
+**Option 2 — Run locally**
 1. Clone this repository.
-2. Open `HR Analytics Dashboard.pbix` in **Power BI Desktop**.
+2. Open **Power BI Desktop** and load `HR_Analytics.csv` as the data source.
 3. Use the **Human Resources / Research & Development / Sales** buttons to filter by department.
 4. Click the **Female / Male** cards to filter by gender.
 5. Toggle **DARK / LIGHT** in the top-right corner to switch themes.
@@ -88,12 +92,12 @@ The report is built on a **star schema** for clean, fast cross-filtering:
 ## 📁 Repository Structure
 
 ```
-hr-analytics-dashboard/
-├── HR Analytics Dashboard.pbix   # Power BI report file
-├── assets/                       # Dashboard screenshots
-│   ├── dashboard-overview-dark.png
-│   ├── dashboard-department-filter.png
-│   └── dashboard-light-filtered.png
+HR-Analytics-Dashboard/
+├── Dashboard_Img/
+│   ├── Dark_version.png     # Dashboard screenshot — dark theme
+│   └── Light_version.png    # Dashboard screenshot — light theme
+├── HR_Analytics.csv         # Source dataset (IBM HR Analytics)
+├── LICENSE
 └── README.md
 ```
 
